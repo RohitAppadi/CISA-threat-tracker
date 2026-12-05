@@ -11,13 +11,13 @@ Automated Threat Intelligence Dashboard powered by GitHub Actions.
 
 ## 🛡 Live Threat Dashboard
 
-**🕒 Last Checked:** 2026-12-03 23:50 UTC
+**🕒 Last Checked:** 2026-12-05 06:05 UTC
 
-**📦 Catalog Version:** 2026.12.03
+**📦 Catalog Version:** 2026.12.04
 
-**📅 Feed Released:** 2026-12-03T17:50:29.3601Z
+**📅 Feed Released:** 2026-12-04T18:49:17.5459Z
 
-**📊 Total Known Exploited Vulnerabilities:** 1811
+**📊 Total Known Exploited Vulnerabilities:** 1814
 
 **🌐 Source:** Official CISA Known Exploited Vulnerabilities (KEV) Catalog
 
@@ -25,11 +25,11 @@ Automated Threat Intelligence Dashboard powered by GitHub Actions.
 
 | CVE | Vendor | Product | Date Added | Ransomware |
 |------|--------|---------|------------|------------|
+| CVE-2026-139934 | Microsoft | Azure API Management (APIM) | 2026-12-04 | 🟡 Unknown |
+| CVE-2026-80325 | Ping Identity | PingIDM | 2026-12-04 | 🟡 Unknown |
+| CVE-2026-80326 | Ping Identity | PingIDM | 2026-12-04 | 🟡 Unknown |
 | CVE-2026-87887 | Acronis | Acronis Backup | 2026-12-03 | 🟡 Unknown |
 | CVE-2026-125160 | TYPO3 | TYPO3 CMS | 2026-11-30 | 🟡 Unknown |
-| CVE-2026-61500 | Rejetto | HTTP File Server (HFS) | 2026-11-30 | 🟡 Unknown |
-| CVE-2026-120705 | OSGeo | GeoServer | 2026-11-27 | 🟡 Unknown |
-| CVE-2026-129243 | OSGeo | GeoServer | 2026-11-27 | 🟡 Unknown |
 
 <!-- THREAT-FEED:END -->
 
