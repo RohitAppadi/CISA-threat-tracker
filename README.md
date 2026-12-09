@@ -11,11 +11,11 @@ Automated Threat Intelligence Dashboard powered by GitHub Actions.
 
 ## 🛡 Live Threat Dashboard
 
-**🕒 Last Checked:** 2026-12-08 09:53 UTC
+**🕒 Last Checked:** 2026-12-09 09:45 UTC
 
-**📦 Catalog Version:** 2026.12.07
+**📦 Catalog Version:** 2026.12.08
 
-**📅 Feed Released:** 2026-12-07T17:52:49.0146Z
+**📅 Feed Released:** 2026-12-08T17:37:16.9325Z
 
 **📊 Total Known Exploited Vulnerabilities:** 1815
 
