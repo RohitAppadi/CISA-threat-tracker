@@ -11,13 +11,13 @@ Automated Threat Intelligence Dashboard powered by GitHub Actions.
 
 ## 🛡 Live Threat Dashboard
 
-**🕒 Last Checked:** 2026-12-09 09:45 UTC
+**🕒 Last Checked:** 2026-12-10 13:04 UTC
 
-**📦 Catalog Version:** 2026.12.08
+**📦 Catalog Version:** 2026.12.09
 
-**📅 Feed Released:** 2026-12-08T17:37:16.9325Z
+**📅 Feed Released:** 2026-12-09T20:16:27.4496Z
 
-**📊 Total Known Exploited Vulnerabilities:** 1815
+**📊 Total Known Exploited Vulnerabilities:** 1821
 
 **🌐 Source:** Official CISA Known Exploited Vulnerabilities (KEV) Catalog
 
@@ -25,11 +25,11 @@ Automated Threat Intelligence Dashboard powered by GitHub Actions.
 
 | CVE | Vendor | Product | Date Added | Ransomware |
 |------|--------|---------|------------|------------|
-| CVE-2026-145693 | Microsoft | Exchange Server | 2026-12-07 | 🟡 Unknown |
-| CVE-2026-139934 | Microsoft | Azure API Management (APIM) | 2026-12-04 | 🟡 Unknown |
-| CVE-2026-80325 | Ping Identity | PingIDM | 2026-12-04 | 🟡 Unknown |
-| CVE-2026-80326 | Ping Identity | PingIDM | 2026-12-04 | 🟡 Unknown |
-| CVE-2026-87887 | Acronis | Acronis Backup | 2026-12-03 | 🟡 Unknown |
+| CVE-2026-23871 | Meta Platforms | WhatsApp | 2026-12-09 | 🟡 Unknown |
+| CVE-2026-52910 | Linux | Kernel | 2026-12-09 | 🟡 Unknown |
+| CVE-2026-142748 | Microsoft | .NET Framework | 2026-12-09 | 🟡 Unknown |
+| CVE-2026-145717 | F5 | BIG-IP APM | 2026-12-09 | 🟡 Unknown |
+| CVE-2026-144435 | F5 | AI Guardrails and Red Team | 2026-12-09 | 🟡 Unknown |
 
 <!-- THREAT-FEED:END -->
 
