@@ -11,13 +11,13 @@ Automated Threat Intelligence Dashboard powered by GitHub Actions.
 
 ## 🛡 Live Threat Dashboard
 
-**🕒 Last Checked:** 2026-12-10 13:04 UTC
+**🕒 Last Checked:** 2026-12-11 13:45 UTC
 
-**📦 Catalog Version:** 2026.12.09
+**📦 Catalog Version:** 2026.12.10
 
-**📅 Feed Released:** 2026-12-09T20:16:27.4496Z
+**📅 Feed Released:** 2026-12-10T20:48:33.5411Z
 
-**📊 Total Known Exploited Vulnerabilities:** 1821
+**📊 Total Known Exploited Vulnerabilities:** 1825
 
 **🌐 Source:** Official CISA Known Exploited Vulnerabilities (KEV) Catalog
 
@@ -25,11 +25,11 @@ Automated Threat Intelligence Dashboard powered by GitHub Actions.
 
 | CVE | Vendor | Product | Date Added | Ransomware |
 |------|--------|---------|------------|------------|
+| CVE-2026-136858 | JetBrains | TeamCity | 2026-12-10 | 🟡 Unknown |
+| CVE-2026-147577 | Fortinet | FortiAnalyzer and FortiManager | 2026-12-10 | 🟡 Unknown |
+| CVE-2026-0342 | Palo Alto Networks | PAN-OS | 2026-12-10 | 🟡 Unknown |
+| CVE-2026-105519 | Microsoft | Windows | 2026-12-10 | 🟡 Unknown |
 | CVE-2026-23871 | Meta Platforms | WhatsApp | 2026-12-09 | 🟡 Unknown |
-| CVE-2026-52910 | Linux | Kernel | 2026-12-09 | 🟡 Unknown |
-| CVE-2026-142748 | Microsoft | .NET Framework | 2026-12-09 | 🟡 Unknown |
-| CVE-2026-145717 | F5 | BIG-IP APM | 2026-12-09 | 🟡 Unknown |
-| CVE-2026-144435 | F5 | AI Guardrails and Red Team | 2026-12-09 | 🟡 Unknown |
 
 <!-- THREAT-FEED:END -->
 
