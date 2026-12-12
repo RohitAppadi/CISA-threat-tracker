@@ -11,13 +11,13 @@ Automated Threat Intelligence Dashboard powered by GitHub Actions.
 
 ## 🛡 Live Threat Dashboard
 
-**🕒 Last Checked:** 2026-12-11 13:45 UTC
+**🕒 Last Checked:** 2026-12-12 13:43 UTC
 
-**📦 Catalog Version:** 2026.12.10
+**📦 Catalog Version:** 2026.12.11
 
-**📅 Feed Released:** 2026-12-10T20:48:33.5411Z
+**📅 Feed Released:** 2026-12-11T20:18:40.5654Z
 
-**📊 Total Known Exploited Vulnerabilities:** 1825
+**📊 Total Known Exploited Vulnerabilities:** 1826
 
 **🌐 Source:** Official CISA Known Exploited Vulnerabilities (KEV) Catalog
 
@@ -25,11 +25,11 @@ Automated Threat Intelligence Dashboard powered by GitHub Actions.
 
 | CVE | Vendor | Product | Date Added | Ransomware |
 |------|--------|---------|------------|------------|
+| CVE-2026-140097 | Vite | Vite | 2026-12-11 | 🟡 Unknown |
 | CVE-2026-136858 | JetBrains | TeamCity | 2026-12-10 | 🟡 Unknown |
 | CVE-2026-147577 | Fortinet | FortiAnalyzer and FortiManager | 2026-12-10 | 🟡 Unknown |
 | CVE-2026-0342 | Palo Alto Networks | PAN-OS | 2026-12-10 | 🟡 Unknown |
 | CVE-2026-105519 | Microsoft | Windows | 2026-12-10 | 🟡 Unknown |
-| CVE-2026-23871 | Meta Platforms | WhatsApp | 2026-12-09 | 🟡 Unknown |
 
 <!-- THREAT-FEED:END -->
 
