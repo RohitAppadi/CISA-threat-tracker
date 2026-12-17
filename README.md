@@ -11,13 +11,13 @@ Automated Threat Intelligence Dashboard powered by GitHub Actions.
 
 ## 🛡 Live Threat Dashboard
 
-**🕒 Last Checked:** 2026-12-15 18:23 UTC
+**🕒 Last Checked:** 2026-12-17 04:42 UTC
 
-**📦 Catalog Version:** 2026.12.15
+**📦 Catalog Version:** 2026.12.16
 
-**📅 Feed Released:** 2026-12-15T17:48:53.3599Z
+**📅 Feed Released:** 2026-12-16T20:17:57.528Z
 
-**📊 Total Known Exploited Vulnerabilities:** 1828
+**📊 Total Known Exploited Vulnerabilities:** 1850
 
 **🌐 Source:** Official CISA Known Exploited Vulnerabilities (KEV) Catalog
 
@@ -25,11 +25,11 @@ Automated Threat Intelligence Dashboard powered by GitHub Actions.
 
 | CVE | Vendor | Product | Date Added | Ransomware |
 |------|--------|---------|------------|------------|
-| CVE-2026-142119 | ONLYOFFICE | Workspace | 2026-12-15 | 🟡 Unknown |
-| CVE-2026-123903 | Broadcom | VMware vCenter Server | 2026-12-15 | 🟡 Unknown |
-| CVE-2026-140097 | Vite | Vite | 2026-12-11 | 🟡 Unknown |
-| CVE-2026-136858 | JetBrains | TeamCity | 2026-12-10 | 🟡 Unknown |
-| CVE-2026-147577 | Fortinet | FortiAnalyzer and FortiManager | 2026-12-10 | 🟡 Unknown |
+| CVE-2022-32793 | Apple | Multiple Products | 2026-12-16 | 🟡 Unknown |
+| CVE-2022-26771 | Apple | Multiple Products | 2026-12-16 | 🟡 Unknown |
+| CVE-2024-3157 | Google | Chromium | 2026-12-16 | 🟡 Unknown |
+| CVE-2026-120017 | SAP | NetWeaver AS ABAP and ABAP Platform | 2026-12-16 | 🟡 Unknown |
+| CVE-2025-29927 | Vercel | Next.js | 2026-12-16 | 🟡 Unknown |
 
 <!-- THREAT-FEED:END -->
 
