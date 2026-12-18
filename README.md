@@ -11,13 +11,13 @@ Automated Threat Intelligence Dashboard powered by GitHub Actions.
 
 ## 🛡 Live Threat Dashboard
 
-**🕒 Last Checked:** 2026-12-17 04:42 UTC
+**🕒 Last Checked:** 2026-12-18 03:58 UTC
 
-**📦 Catalog Version:** 2026.12.16
+**📦 Catalog Version:** 2026.12.17
 
-**📅 Feed Released:** 2026-12-16T20:17:57.528Z
+**📅 Feed Released:** 2026-12-17T20:04:47.4534Z
 
-**📊 Total Known Exploited Vulnerabilities:** 1850
+**📊 Total Known Exploited Vulnerabilities:** 1853
 
 **🌐 Source:** Official CISA Known Exploited Vulnerabilities (KEV) Catalog
 
@@ -25,11 +25,11 @@ Automated Threat Intelligence Dashboard powered by GitHub Actions.
 
 | CVE | Vendor | Product | Date Added | Ransomware |
 |------|--------|---------|------------|------------|
+| CVE-2026-151754 | Barracuda Networks | Email Security Gateway (ESG) | 2026-12-17 | 🟡 Unknown |
+| CVE-2026-154269 | Drupal | Core | 2026-12-17 | 🟡 Unknown |
+| CVE-2026-133146 | Ping Identity | PingAM | 2026-12-17 | 🟡 Unknown |
 | CVE-2022-32793 | Apple | Multiple Products | 2026-12-16 | 🟡 Unknown |
 | CVE-2022-26771 | Apple | Multiple Products | 2026-12-16 | 🟡 Unknown |
-| CVE-2024-3157 | Google | Chromium | 2026-12-16 | 🟡 Unknown |
-| CVE-2026-120017 | SAP | NetWeaver AS ABAP and ABAP Platform | 2026-12-16 | 🟡 Unknown |
-| CVE-2025-29927 | Vercel | Next.js | 2026-12-16 | 🟡 Unknown |
 
 <!-- THREAT-FEED:END -->
 
